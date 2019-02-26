@@ -1,4 +1,4 @@
-Transforms are stored in Python files, and these Python files themselves are arranged the following way:
+Transforms are stored in Python files, and these Python files themselves are organized in a directory tree that follows this structure:
 
 Each Tool has its own transform directory (eg. metasploit/ for Metasploit)
 Each Tool component has its own directory (eg. db/ for Database, rpc/ for rpc related transforms...)
