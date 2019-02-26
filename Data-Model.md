@@ -6,6 +6,7 @@ Integration of Metasploit objects into a Maltego-conforming object-hierarchy is 
 
 *Netblock entity tied to a workspace with dynamic properties, and transforms dedicated to workspace netblock-as-workspace*
 [netblock-as-workspace](https://github.com/maxlandon/EffectiveCouscous/blob/v0.2/docpics/netblock-as-workspace.png)
+[netblock-as-workspace](./docpics/netblock-as-workspace.png)
 
 ### Database Interaction
 **Observation**: The Metasploit JSON API offers a high level of granularity. Therefore one needs to determine how is to be used this granularity. Example: A credential has a full set of nested attributes, by which it is possible to filter after receiving the JSON dict. But some of these attributes are not useful as filters.
