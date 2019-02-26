@@ -10,7 +10,7 @@ Several attempts (Sploitego, MSploitego) have been made at interfacing Metasploi
 
 * The Metasploit Web Service API (JSON), for exhaustive and versatile consumption of the Metasploit Database content, with easy-to-manage auth.
 
-* As a consequence of the first lack, the granularity of interactions with Metasploit database was weak. Example: A database could only output all hosts -or services- at a time, with no filtering possibility. There was also no possibility of modifying the data in the DB directly from Maltego. See "2/Database Interaction" in [Data Model](https://github.com/maxlandon/EffectiveCouscous/wiki/Data-Model).
+* As a consequence of the first lack, the granularity of interactions with Metasploit database was weak. Example: A database could only output all hosts -or services- at a time, with no filtering possibility. There was also no possibility of modifying the data in the DB directly from Maltego. See **"2/ Database Interaction"** in [Data Model](https://github.com/maxlandon/EffectiveCouscous/wiki/Data-Model).
 
 * Easy-to-use Python RPC librairies for session/console management.
 
