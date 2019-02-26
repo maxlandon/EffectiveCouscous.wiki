@@ -5,7 +5,7 @@ Integration of Metasploit objects into a Maltego-conforming object-hierarchy is 
 **Choice**: - There are no Workspace Entities in Maltego. Because a workspace imposes boundaries only on Metasploit work, and that it can englobe either a single host, netblock or multiples ones, it should not interfere in Maltego' representation of data. - Therefore, in Maltego a workspace is simply a set of dynamic properties that are added to a Maltego Entity, such as a Netblock or a Host. - From this "entity-as-workspace", can be retrieved things such as credentials applying to a whole domain, or to a host computer. - Even a single host can be a workspace, and its IP being the workspace boundary, and maybe even opened in a different graph.
 
 *Netblock entity tied to a workspace with dynamic properties, and transforms dedicated to workspace netblock-as-workspace*
-![netblock-as-workspace]([netblock-as-workspace](https://github.com/maxlandon/EffectiveCouscous/blob/v0.2/docpics/netblock-as-workspace.png)
+![netblock-as-workspace](https://github.com/maxlandon/EffectiveCouscous/blob/v0.2/docpics/netblock-as-workspace.png)
 
 ### Database Interaction
 **Observation**: The Metasploit JSON API offers a high level of granularity. Therefore one needs to determine how is to be used this granularity. Example: A credential has a full set of nested attributes, by which it is possible to filter after receiving the JSON dict. But some of these attributes are not useful as filters.
