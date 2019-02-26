@@ -1,0 +1,1 @@
+The procedure for installing EffectiveCouscous is the following:
