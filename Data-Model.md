@@ -16,8 +16,8 @@ Integration of Metasploit objects into a Maltego-conforming object-hierarchy is 
 **Choice**: This means there are two filters for transform 'exposition': the type of Input, and the Transform Set. The first filter will act as a Workflow filter, while the second will act as a Tool filter. (This is somewhat related to the previous point.)
 
 *IPv4Address entity tied to a Metasploit Host just with its HostID property, and transforms dedicated to this "IP-as-Host" ip-as-host* 
-[ip-as-host](https://github.com/maxlandon/EffectiveCouscous/blob/v0.2/docpics/ip-as-host.png)
+![ip-as-host](https://github.com/maxlandon/EffectiveCouscous/blob/v0.2/docpics/ip-as-host.png)
 
 *Metasploit Service entity and its transforms for pull/push properties to/from Metasploit (a 2-way refresh) and an Enum Creds transform, picking the appropriate Creds in the DB.*
-[msf-service](https://github.com/maxlandon/EffectiveCouscous/blob/v0.2/docpics/msf-service.png)
+![msf-service](https://github.com/maxlandon/EffectiveCouscous/blob/v0.2/docpics/msf-service.png)
 
