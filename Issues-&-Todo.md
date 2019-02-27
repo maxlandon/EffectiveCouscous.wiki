@@ -41,3 +41,6 @@
 * When multiple entities have the same, subclassed transform, selection of these entities will incur a transform list with the same entry several times. Will be annoying if there are 10-20 different entities with the same transform. APPARENTLY THIS FLUCTUATES WITH MALTEGO CLIENTS, NOT OUR PROBLEM.
 Choices:
 * 4 Host entities: MetasploitHost, Windows, Linux, Apple.
+
+#### Append Host Properties
+* Check for already present properties, and prompt the user for confirming he wants to change the properties.
