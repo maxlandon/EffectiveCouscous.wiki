@@ -11,7 +11,7 @@
 * Almost all entity fields are just Field() classes. Wherever possible, replace them with more precise types such as EnumEntityField(), or more important, StringEntityField().
 
 #### Namespace, Type & Aliases.
-* Entity classes have namespace, type, and alias attributes. At least concerning namespace and type, they seem to be useful only to the Maltego client's logic. (This conclusion is based on the fact that these namespaces are not called in Python as threat.ip.location: they can only be used in dictionary indexing methods dict['threat.ip.location']).
+* Entity classes have namespace, type, and alias attributes. At least concerning namespace and type, they seem to be useful only to the Maltego client's logic. (This conclusion is based on the fact that these namespaces are not called in Python as threat.ip.location: they can only be used in dictionary indexing methods `dict['threat.ip.location'])`.
 * A good thing would be to harmonize the entire EffectiveCouscous namespace, taking into account all the future tools and entities to be integrated. Therefore, even if this namespace is not used in the Python code, it might appear to be useful in the Maltego client.
 #### Icons
 * Add Adapting Icons to already coded Entities/property sets.
