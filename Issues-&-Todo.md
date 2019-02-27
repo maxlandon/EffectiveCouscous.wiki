@@ -8,10 +8,10 @@
 
 ## Todo
 #### Naming
-* Almost all entity fields are just Field() classes. Wherever possible, replace them with more precise types such as EnumEntityField(), or more important, StringEntityField().
+* Almost all entity fields are just `Field()` classes. Wherever possible, replace them with more precise types such as `EnumEntityField()`, or more important, `StringEntityField()`.
 
 #### Namespace, Type & Aliases.
-* Entity classes have namespace, type, and alias attributes. At least concerning namespace and type, they seem to be useful only to the Maltego client's logic. (This conclusion is based on the fact that these namespaces are not called in Python as threat.ip.location: they can only be used in dictionary indexing methods `dict['threat.ip.location'])`.
+* Entity classes have namespace, type, and alias attributes. At least concerning namespace and type, they seem to be useful only to the Maltego client's logic. (This conclusion is based on the fact that these namespaces are not called in Python as `threat.ip.location`: they can only be used in dictionary indexing methods `dict['threat.ip.location'])`.
 * A good thing would be to harmonize the entire EffectiveCouscous namespace, taking into account all the future tools and entities to be integrated. Therefore, even if this namespace is not used in the Python code, it might appear to be useful in the Maltego client.
 #### Icons
 * Add Adapting Icons to already coded Entities/property sets.
@@ -38,7 +38,7 @@
 * Establish a manner to represent and process a Metasploit Note/Loot object in Maltego, while making it easy to reuse with other tools.
 
 #### Config Files
-* Currently, Effective-Couscous loads the config file local to the package (not the ~/.canari/canari.conf). It may be good to change this, or simply to add user-specific parameters in both config files, at install.
+* Currently, Effective-Couscous loads the config file local to the package (not the `~/.canari/canari.conf`). It may be good to change this, or simply to add user-specific parameters in both config files, at install.
 
 #### Entity Diversity
 * Is it useful to have a different Entity type for every single Operating System, service, etc ? This incurs the need to replicate transforms for each Entity. This replication is not very costly ( a 5-lines subclassing ), but it would be tedious to do so for every single one of them. Might be worth the try, though.
