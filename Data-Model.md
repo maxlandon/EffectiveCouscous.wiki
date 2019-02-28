@@ -1,4 +1,10 @@
-Integration of Metasploit objects into a Maltego-conforming object-hierarchy is of paramount importance, as it conditions the success of this project. Upon acknowledgement of each framework's strengths, some arbitrary choices are needed to preserve them:
+In order to integrate several tools in EffectiveCouscous, it is important to devise a unified Entity Namespace, for easier management.
+Ideally, it should allow any Entity type to be used by any concerned tool. For instance, a `Service()` should already have Metasploit, Nikto and Burpsuite Attributes, so that it can be easily added, modified, deleted or used from/to any of these tools. 
+
+Integration of Metasploit objects into a Maltego-conforming object-hierarchy is of paramount importance, as it conditions the success of this project. Given the importance of Metasploit, it will be used as the base namespace for almost -if not all- Entity Classes. 
+(See Section **Entity Namespace Model** for explanations about this choice.)
+
+Upon acknowledgement of each framework's strengths, some arbitrary choices are needed to preserve them:
 
 ### Workspace Integration
 * **Observation**: Maltego is efficient at representing network structures from a functional standpoint. Yet it can actually represent numerous kinds of networks, not only ones made of computer systems. On the other hand, Metasploit heavily relies on the use of Workspaces, which have their own limitations, such as having different class C networks in the same workspace. MSF workspaces however greatly help with loot, creds, and services management.
