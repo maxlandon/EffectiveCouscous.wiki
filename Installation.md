@@ -1,4 +1,4 @@
-### I- Installation
+### I - Installation
 
 The procedure for installing EffectiveCouscous is the following:
 
@@ -14,7 +14,7 @@ The procedure for installing EffectiveCouscous is the following:
 
 ` canari create-profile EffectiveCouscous`
 
-*( During this command, you will be prompted to create a new Canari conf file. Type Y(es) as many times as needed )*
+( During this command, you will be prompted to create a new Canari conf file. Type Y(es) as many times as needed )
 
 *3) Open Maltego (must not be the first time you start it)*
 
