@@ -6,7 +6,7 @@ The procedure for installing EffectiveCouscous is the following:
 
 ` git clone https://github.com/maxlandon/EffectiveCouscous.git`
 
-` cd EffectiveCouscous`
+` cd EffectiveCouscous/`
 
 *2) Generate the Profile that will be imported in Maltego.*
 
