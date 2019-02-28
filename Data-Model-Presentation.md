@@ -4,7 +4,7 @@ Integration of Metasploit objects into a Maltego-conforming object-hierarchy is 
 
 Upon acknowledgement of each framework's strengths, some arbitrary choices are needed to preserve them:
 
-#### Entity Tree Logic
+#### 1) Entity Tree Logic
 In order to integrate several tools in EffectiveCouscous, it is important to devise a unified Entity tree (and namespace), for easier management.
 
 * **Observation**: Ideally, it should allow any given Entity type to be used by any concerned tool, while never restraining its use by other tools of the same category: for instance, a Service Entity should already have Metasploit, Nikto and Burpsuite Attributes (even if some attributes are not assigned/used yet), so that this Entity can be easily added, modified, deleted or used from/to any of these tools. 
