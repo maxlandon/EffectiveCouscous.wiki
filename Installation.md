@@ -28,4 +28,4 @@ Interaction with the Metasploit DB is made through its Web Service.
 `src/EffectiveCouscous/resources/etc/EffectiveCouscous.conf` 
 under the section `[EffectiveCouscous.local]`, next to `userapitoken =` 
 
-**2) If needed, change the Metasploit Web Service URI Path, next to `baseurl =`
+**2) If needed, change the Metasploit Web Service URI Path**, next to `baseurl =`
