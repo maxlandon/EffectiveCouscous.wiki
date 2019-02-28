@@ -37,4 +37,5 @@ Python 3.X required.
 
 ### Distribution Support
 Tested on Arch Linux. 
+
 Should work on any distribution without issues. 
