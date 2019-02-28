@@ -1,3 +1,5 @@
+### Installation
+
 The procedure for installing EffectiveCouscous is the following:
 
 **1) Clone this repository**
@@ -29,6 +31,9 @@ Interaction with the Metasploit DB is made through its Web Service.
 under the section `[EffectiveCouscous.local]`, next to `userapitoken =` 
 
 **2) If needed, change the Metasploit Web Service URI Path**, next to `baseurl =`
+
+### Python Version
+Python 3.X required.
 
 ### Distribution Support
 Tested on Arch Linux. 
