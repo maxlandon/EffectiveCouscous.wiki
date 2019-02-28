@@ -1,6 +1,6 @@
 ## Issues
 #### Property Sets, Transforms & Categorization
-* Even if all properties are declared, an empty Temp property will apppear. Alternatively, when a transform adds dynamic properties to an object already having some, the first one will loose its key. The value remains.
+* If a dynamic property is used as the Entity's value, its display_name in the properties list appears as `Temp`
 * Because Maltego entities might have different sets of dynamic properties for representing Metasploit objects, the transforms that are available to this entities are not filtered adequately, which is a problem when, for example, raw groups of entities lack some properties needed by the transform to run correctly. This is due to representing Metasploit entities in the form of property sets.
 
 #### API Issues, Python code bugs, etc...
