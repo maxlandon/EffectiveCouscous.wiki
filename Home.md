@@ -1,8 +1,8 @@
 The documentation for the EffectiveCouscous project is articulated around the following pages:
 1. [Installation](https://github.com/maxlandon/EffectiveCouscous/wiki/Installation)
 2. [Usage](https://github.com/maxlandon/EffectiveCouscous/wiki/Usage)
-3. [Data Model](https://github.com/maxlandon/EffectiveCouscous/wiki/Data-Model)
-4. [ Entity Code Structure (Developers)](https://github.com/maxlandon/EffectiveCouscous/wiki/Entity-Code-Structure-(Developers))
+3. [Data Model Presentation](https://github.com/maxlandon/EffectiveCouscous/wiki/Data-Model-Presentation)
+4. [Entity Code Structure (Developers)](https://github.com/maxlandon/EffectiveCouscous/wiki/Entity-Code-Structure-(Developers))
 5. [Transform Code Structure (Developers)](https://github.com/maxlandon/EffectiveCouscous/wiki/Tranform-Code-Structure-(Developers))
 6. [Previous Approaches & Implementations](https://github.com/maxlandon/EffectiveCouscous/wiki/Previous-Approaches-&-Implementations)
 7. [Transforms List](https://github.com/maxlandon/EffectiveCouscous/wiki/Transforms-List)
