@@ -20,3 +20,8 @@ The procedure for installing EffectiveCouscous is the following:
 * Click on 'Import'.
 * Click on 'Import Configuration'.
 * Follow prompts.
+
+### Setup
+Interaction with the Metasploit DB is made through its Web Service. Find your API user token and copy it into
+`src/EffectiveCouscous/resources/etc/EffectiveCouscous.conf` 
+under the section `[EffectiveCouscous.local]`, next to `userapitoken =` 
