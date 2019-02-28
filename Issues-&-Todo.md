@@ -25,9 +25,9 @@
 * When a Metasploit workspace has the same host under several IPs, it automatically switches its services if they have been discovered for the new IP. However there is an issue when retrieving them in Maltego, because each host will be considered a different one and two Host entities will appear. When the Host Entity will retrieve the services, an error will raise that there are no services. The issue also appears when both Host Entities are merged into one, because one IP will override the other, as well as the Host ID. Therefore the remaining entity cannot retrieve the services assigned under the other IP in Metasploit
 
 #### Entity Appearance
-* THE BIGGEST TODO EVER would be a damn long list of Operating Systems, Services, Programs and their appropriate 48x48 icon. A clear way to integrate such a list should be devised, so this list can be leveraged as an Entity 'reservoir'. At the moment, any Metasploit host is an instance of the OperatingSystem class, until found a final solution.
-* Add Adapting Icons to already coded Entities/property sets.
-* Use ServiceFactory from Msploitego, or similar concept.
+* THE BIGGEST TODO EVER would be a damn long list of Operating Systems, Services, Programs and their appropriate 48x48 icon. A clear way to integrate such a list should be devised, so this list can be leveraged as an Entity 'reservoir'. 
+* At the moment, there is one common base class for all hosts: MetasploitHost. This class is subclassed by LinuxHost, WindowsHost and AppleHost. Icon determination is not coded directly into these Entities classes, in order to get more granularity in Icon choices.
+The OS Factory and Service Factory are the modules taking care of this.
 
 #### Utilities
 * Make a utility class for managing different Databases, with potentially a GUI that helps managing the Metasploit Web Service. Potentially not useful to go that far though...
