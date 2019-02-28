@@ -30,4 +30,6 @@ under the section `[EffectiveCouscous.local]`, next to `userapitoken =`
 
 **2) If needed, change the Metasploit Web Service URI Path**, next to `baseurl =`
 
-Tested on Arch Linux
+### Distribution Support
+Tested on Arch Linux. 
+Should work on any distribution without issues. 
