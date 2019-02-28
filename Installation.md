@@ -1,4 +1,4 @@
-### Installation
+### I- Installation
 
 The procedure for installing EffectiveCouscous is the following:
 
@@ -23,7 +23,7 @@ The procedure for installing EffectiveCouscous is the following:
 * Click on 'Import Configuration'.
 * Follow prompts.
 
-### Setup
+### II - Setup
 Interaction with the Metasploit DB is made through its Web Service. 
 
 *1) Find your API user token* and copy it into
