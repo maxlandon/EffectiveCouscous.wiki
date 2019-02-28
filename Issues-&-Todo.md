@@ -1,7 +1,7 @@
 ## Issues
 #### Property Sets, Transforms & Categorization
 * If a dynamic property is used as the Entity's value, its display_name in the properties list appears as `Temp`
-* Because Maltego entities might have different sets of dynamic properties for representing Metasploit objects, the transforms that are available to this entities are not filtered adequately, which is a problem when, for example, raw groups of entities lack some properties needed by the transform to run correctly. This is due to representing Metasploit entities in the form of property sets.
+* Because Maltego entities might have different sets of dynamic properties for representing Metasploit objects, the transforms that are available to these entities are not filtered adequately, which is a problem when, for example, raw groups of entities lack some properties needed by the transform to run correctly. This is due to representing Metasploit entities in the form of property sets.
 
 #### API Issues, Python code bugs, etc...
 * Python treats integers of value 0 as being None in a weird way: when querying the value from the dict received via API call, a 0 is printed. However, and despite this 0 is assigned to a Maltego Host as a property, the query of this property will yield a "None" response.
@@ -13,6 +13,7 @@
 #### Namespace, Type & Aliases.
 * Entity classes have namespace, type, and alias attributes. At least concerning namespace and type, they seem to be useful only to the Maltego client's logic. (This conclusion is based on the fact that these namespaces are not called in Python as `threat.ip.location`: they can only be used in dictionary indexing methods `dict['threat.ip.location'])`.
 * A good thing would be to harmonize the entire EffectiveCouscous namespace, taking into account all the future tools and entities to be integrated. Therefore, even if this namespace is not used in the Python code, it might appear to be useful in the Maltego client.
+
 #### Icons
 * Add Adapting Icons to already coded Entities/property sets.
    * Ports
@@ -45,6 +46,3 @@
 * When multiple entities have the same, subclassed transform, selection of these entities will incur a transform list with the same entry several times. Will be annoying if there are 10-20 different entities with the same transform. APPARENTLY THIS FLUCTUATES WITH MALTEGO CLIENTS, NOT OUR PROBLEM.
 Choices:
 * 4 Host entities: MetasploitHost, Windows, Linux, Apple.
-
-#### Append Host Properties
-* Check for already present properties, and prompt the user for confirming he wants to change the properties.
