@@ -16,23 +16,13 @@ This is not a huge problem if there are only 1 or 2 builtin entities that overlo
 #### Naming
 * Almost all entity fields are just `Field()` classes. Wherever possible, replace them with more precise types such as `EnumEntityField()`, or more important, `StringEntityField()`.
 
-#### Namespace, Type & Aliases.
-* Entity classes have namespace, type, and alias attributes. At least concerning namespace and type, they seem to be useful only to the Maltego client's logic. (This conclusion is based on the fact that these namespaces are not called in Python as `threat.ip.location`: they can only be used in dictionary indexing methods `dict['threat.ip.location'])`.
-* A good thing would be to harmonize the entire EffectiveCouscous namespace, taking into account all the future tools and entities to be integrated. Therefore, even if this namespace is not used in the Python code, it might appear to be useful in the Maltego client.
-
-#### Icons
-* Add Adapting Icons to already coded Entities/property sets.
-   * Ports
-   * Operating Systems
-   * Services
-   * Credentials
-
 #### Entity Merging
 * When a Metasploit workspace has the same host under several IPs, it automatically switches its services if they have been discovered for the new IP. However there is an issue when retrieving them in Maltego, because each host will be considered a different one and two Host entities will appear. When the Host Entity will retrieve the services, an error will raise that there are no services. The issue also appears when both Host Entities are merged into one, because one IP will override the other, as well as the Host ID. Therefore the remaining entity cannot retrieve the services assigned under the other IP in Metasploit
 
 #### Entity Appearance
 * THE BIGGEST TODO EVER would be a damn long list of Operating Systems, Services, Programs and their appropriate 48x48 icon. A clear way to integrate such a list should be devised, so this list can be leveraged as an Entity 'reservoir'. 
-* At the moment, there is one common base class for all hosts: MetasploitHost. This class is subclassed by LinuxHost, WindowsHost and AppleHost. Icon determination is not coded directly into these Entities classes, in order to get more granularity in Icon choices.
+* At the moment, there is one common base class for all hosts: MetasploitHost. 
+* Icon determination is not coded directly into Entities classes, in order to get more granularity in Icon choices.
 The OS Factory and Service Factory are the modules taking care of this.
 
 #### Utilities
@@ -46,9 +36,3 @@ The OS Factory and Service Factory are the modules taking care of this.
 
 #### Config Files
 * Currently, Effective-Couscous loads the config file local to the package (not the `~/.canari/canari.conf`). It may be good to change this, or simply to add user-specific parameters in both config files, at install.
-
-#### Entity Diversity
-* Is it useful to have a different Entity type for every single Operating System, service, etc ? This incurs the need to replicate transforms for each Entity. This replication is not very costly ( a 5-lines subclassing ), but it would be tedious to do so for every single one of them. Might be worth the try, though.
-* When multiple entities have the same, subclassed transform, selection of these entities will incur a transform list with the same entry several times. Will be annoying if there are 10-20 different entities with the same transform. APPARENTLY THIS FLUCTUATES WITH MALTEGO CLIENTS, NOT OUR PROBLEM.
-Choices:
-* 4 Host entities: MetasploitHost, Windows, Linux, Apple.
