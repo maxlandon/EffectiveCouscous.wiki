@@ -1,4 +1,4 @@
-## Issues
+## I - Issues
 #### Property Sets, Transforms & Categorization
 * If a dynamic property is used as the Entity's value, its display_name in the properties list appears as `Temp`
 * Because Maltego entities might have different sets of dynamic properties for representing Metasploit objects, the transforms that are available to these entities are not filtered adequately, which is a problem when, for example, raw groups of entities lack some properties needed by the transform to run correctly. This is due to representing Metasploit entities in the form of property sets.
@@ -12,7 +12,7 @@
 
 This is not a huge problem if there are only 1 or 2 builtin entities that overloaded, but if this number grows it will become cumbersome... 
 
-## Todo
+## II - Todo
 #### Naming
 * Almost all entity fields are just `Field()` classes. Wherever possible, replace them with more precise types such as `EnumEntityField()`, or more important, `StringEntityField()`.
 
