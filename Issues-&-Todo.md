@@ -12,6 +12,9 @@
 
 This is not a huge problem if there are only 1 or 2 builtin entities that overloaded, but if this number grows it will become cumbersome... 
 
+#### Random bugs in Maltego client's Entity hierarchy
+* Sometimes, maybe because of an inconsistent Profile or Entity file being imported, Maltego Client does not infer the right hierarchy of Entities, so that transforms are not available to all expected entities (between other problems).
+
 ## II - Todo
 #### Naming
 * Almost all entity fields are just `Field()` classes. Wherever possible, replace them with more precise types such as `EnumEntityField()`, or more important, `StringEntityField()`.
