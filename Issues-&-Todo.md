@@ -36,3 +36,8 @@ The OS Factory and Service Factory are the modules taking care of this.
 
 #### Config Files
 * Currently, Effective-Couscous loads the config file local to the package (not the `~/.canari/canari.conf`). It may be good to change this, or simply to add user-specific parameters in both config files, at install.
+
+
+## III - DO NOT
+#### Confusing Python code Entity inheritance and Maltego code inheritance.
+* Python Entity definition class: Do not make an Entity class inherit from the class of an Entity higher hierarchically in Maltego. The way Canari looks up class properties is ambiguous to the Maltego client, so it will mess everything up *WITH HUNDREDS OF EXCEPTIONS AND A TOTALLY UNUSABLE MALTEGO CLIENT*. 
