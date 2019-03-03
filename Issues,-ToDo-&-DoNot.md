@@ -44,7 +44,7 @@ The OS Factory and Service Factory are the modules taking care of this.
 ## III - DO NOT
 #### Confusing Python code Entity inheritance and Maltego code inheritance.
 Python Entity definition class: Do not make an Entity class inherit from the class of an Entity higher hierarchically in Maltego, for the sake of saving a few lines of properties' code...
-
+```python
 class MetasploitHost(Entity):
       _namespace = "foo.host"
 
@@ -55,9 +55,11 @@ class LinuxHost(MetasploitHost):
     _namespace_ = "foo.host.MetasploitHost"
 
 """ Using inheritance to get/set props on this Entity class """
+```
 ...And then accessing the values of LinuxHost() in transforms....
-
+```python
 host = LinuxHost()
 host.name = "Foo"
+```
 ... because:
 The way Canari looks up class properties, in this case, is ambiguous to the Maltego client (it considers the properties to be MetasploitHost's, not LinuxHost's ones) so it will mess everything up WITH HUNDREDS OF EXCEPTIONS AND A TOTALLY UNUSABLE MALTEGO CLIENT.
