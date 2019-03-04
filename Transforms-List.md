@@ -1,4 +1,3 @@
-##             New Transform Categorization Namespace.
 
 The Categorization of Transforms follows the same pattern used in the [Transform Code Structure](https://github.com/maxlandon/EffectiveCouscous/wiki/Transform-Code-Structure-(Developers)):
 
