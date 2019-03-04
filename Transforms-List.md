@@ -1,9 +1,37 @@
-For each entity, several sets of transforms are possible. Each transform belongs to a category set, such as 'MSF | DB | Enumerate'. Sets are classified according to the following rules:
+##             New Transform Categorization Namespace.
 
-* **Enumerate**: Transforms that retrieve a set of a least one object beside/lower in the hierarchy. Example, a Host can retrieve its Services, and a Service can retrieve its respective Credentials.
-* **Association**: Transforms that link a Maltego entity to a Metasploit object, new or existing. Example: a Netblock can have workspace properties, a common IPv4 can produce an IPv4 linked to a Metasploit host, etc...
-* **Entity (Workspace/Host/Service/etc.)**: Transforms that act on the entity itself, not on surrounding entities related to it. Example: Push/Pull transforms, which allow get/post operations on a Host, a Service, etc, deletion in MSF database also.
+The Categorization of Transforms follows the same pattern used in the [Transform Code Structure](https://github.com/maxlandon/EffectiveCouscous/wiki/Transform-Code-Structure-(Developers)):
 
+* This makes easier to locate the code if one wants to debug/change it.
+* It represents well the Transform inheritance used by the Maltego Client.
+
+_____________________________________________________________________________
+**Example:**
+```
+Msf__DB              | Service     | Associate
+Msf__DB              | Service     | Enumerate
+Msf__DB              | Service     | Update
+Msf__DB              | Service.Web | Enumerate
+Msf__RPC - Auxiliary | Service.Web | Scan	
+Msf__RPC - Exploit   | Service     | Select
+```
+Where:
+
+*1. Tool & Components*
+* **Msf_DB** is the Tool and its main functional component
+* **- Auxiliary** is an optional functional subdomain of the main component.
+
+*2. Entity Input*
+* **Service** is the Entity base type.
+* **.Web** is the Entity subtype. (when not present, that implicitly means "Base")
+
+*3. Transform Set*
+* **Enumerate**: Transforms that retrieve a set of a least one object beside/lower in the hierarchy. 
+Example, a Host can retrieve its Services, and a Service can retrieve its respective Credentials.
+* **Association**: Transforms that link a Maltego entity to a Metasploit object, new or existing. 
+Example: a Netblock can have workspace properties, a common IPv4 can produce an IPv4 linked to a Metasploit host, etc...
+
+________________________________________________________
 **Netblock**
 * Metasploit | DB | Enumerate
     * *Get Hosts IP*
