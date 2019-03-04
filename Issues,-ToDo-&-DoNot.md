@@ -34,6 +34,9 @@ The OS Factory and Service Factory are the modules taking care of this.
 #### MetasploitCredential
 * Finish Pull/Push Credential transforms: For the Push, needs to implement the full dictionary required by the API. It is not exactly the same as one from GET requests, so it cannot be fetched-then-put this way.
 
+#### Enumerate Host
+* Problem with os_name, os_flavor and name parsing for a Linux Host that is identified only as MetasploitHost, but then picture is changed to Linux.
+
 #### To add
 * Establish a manner to represent and process a Metasploit Note/Loot object in Maltego, while making it easy to reuse with other tools.
 
