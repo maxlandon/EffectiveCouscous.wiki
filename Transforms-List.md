@@ -1,5 +1,5 @@
 
-The Categorization of Transforms follows the same pattern used in the [Transform Code Structure](https://github.com/maxlandon/EffectiveCouscous/wiki/Transform-Code-Structure-(Developers)):
+The Categorization of Transforms follows roughly the same pattern used in the [Transform Code Structure](https://github.com/maxlandon/EffectiveCouscous/wiki/Transform-Code-Structure-(Developers)):
 
 * This makes easier to locate the code if one wants to debug/change it.
 * It represents well the Transform inheritance used by the Maltego Client.
