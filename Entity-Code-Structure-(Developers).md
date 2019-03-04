@@ -7,7 +7,8 @@ those of Transforms.
 The Entity code structure is roughly the following:
 
 * Each major Entity type has a base directory (eg. `host/` for hosts, `service/` for services, `credential/` for credentials, etc).
-* Each major Entity Subtype has its own Python module (eg. `base.py`, for Metasploit Service, `web.py` for Web services, `samba.py` for samba services, etc.)
+* Each major Entity Type has its own Python module (`base.py`, for Service, Host, or Credential)
+* Each major Entity Subtype has its own Python module (`web.py` for Web Services, `samba.py` for samba services, etc., ntlm.py for NTLM Cred Type, etc...)
 
 A Python import example:
 ```python
