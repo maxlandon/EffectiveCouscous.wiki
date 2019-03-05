@@ -1,8 +1,8 @@
 Transforms are stored in Python files, and these Python files themselves are organized in a directory tree that follows this structure:
 
-* Each Tool has its own transform directory (eg. metasploit/ for Metasploit)
+* Each Tool has its own transform directory (eg. `metasploit/` for Metasploit)
 * Each Tool component has its own directory (eg. `db/` for Database, `rpc/` for rpc related transforms...)
-* Each big Entity Type (Host, IPv4Address, Service, Credential, etc) has its own directory.
+* Each big Entity Type (`Host`, `IPv4Address`, `Service`, `Credential`, etc) has its own directory.
 * In each big Entity directory, there are Subtypes (`Base` Hosts/Services/Credentials, `Web`/`SSH` services, `Windows` hosts, and many others). This structure mimics the Entity inheritance in the Maltego Client.
 * In each Tool component directory, each functional domain has its own Python module. (eg. `enumerate.py` for all enumeration transforms, `update.py` for all update transforms, etc...) 
 (*This rule might not always perfectly enforced*)
