@@ -2,19 +2,21 @@ Transforms are stored in Python files, and these Python files themselves are org
 
 * Each Tool has its own transform directory (eg. metasploit/ for Metasploit)
 * Each Tool component has its own directory (eg. `db/` for Database, `rpc/` for rpc related transforms...)
-* Each big Entity Type (`Base` Hosts/Services/Credentials, `Web`/`SSH` services, `Windows` hosts, and many others) has its own directory.
-* In each Tool component directory, each functional domain has its own directory. (eg. `enumerate/` for all enumeration transforms, `push_pull/` for all update transforms, etc.)
-* In each of these functional directories are the Python files, named after the Entities used as input. (eg. `ipv4address.py` contains all transforms with IPv4Address as input, `host.py` for all Host-related Entities, etc.) This rule is not always perfectly enforced, such as for hosts: `host.py` regroups all transforms applying to a Host, no matter which Entity it is.
+* Each big Entity Type (Host, IPv4Address, Service, Credential, etc) has its own directory.
+* In each big Entity directory, there are Subtypes (`Base` Hosts/Services/Credentials, `Web`/`SSH` services, `Windows` hosts, and many others). This structure mimics the Entity inheritance in the Maltego Client.
+* In each Tool component directory, each functional domain has its own Python module. (eg. `enumerate.py` for all enumeration transforms, `update.py` for all update transforms, etc...) 
+(*This rule might not always perfectly enforced*)
 
 An example of this directory structure is the following, presented as a Python import (sometimes used like this):
 ```python
-   from EffectiveCouscous.transforms.metasploit.base.db.enumerate.netblock import EnumerateWorkspaceIP
+   from EffectiveCouscous.transforms.metasploit.db.host.base.enumerate import EnumerateHostIPs
 ```
 Here:
 * **EffectiveCouscous.transforms** is the directory containing all project transforms.
 * **metasploit** contains all transforms related to Metasploit.
 * **db** is the component directory.
-* **enumerate** is the functional directory.
-* **netblock** is the Python file containing all transforms using Netblock as input.
+* **host** is the main Entity directory.
+* **base** is the Entity subtype directory.
+* **enumerate** is the Python module regrouping all enumeration transforms using Host as input.
 
-*You might have noticed that this directory structure is supposed to somehow mimic the Transform Categorization rules presented in the [Transforms List](https://github.com/maxlandon/EffectiveCouscous/wiki/Transforms-List).*
+*You might have noticed that this directory structure is  also supposed to mimic the Transform Categorization rules presented in the [Transforms List](https://github.com/maxlandon/EffectiveCouscous/wiki/Transforms-List).*
