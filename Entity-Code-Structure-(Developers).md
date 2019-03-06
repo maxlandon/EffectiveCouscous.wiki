@@ -9,7 +9,7 @@ The Entity code structure is roughly the following:
 * Each major Entity type has a base directory (eg. `host/` for hosts, `service/` for services, `credential/` for credentials, etc).
 * Each major Entity Type has its own Python module (`base.py`, for Service, Host, or Credential)
 * *For services only*, each Service Subtype is regrouped in a directory named after its hierarchical position in the OSI Model (`application/`, `presentation/`, `transport/`, and so on...)
-* Each major Entity Subtype has its own Python module (`web.py` for Web Services, `samba.py` for samba services, etc., ntlm.py for NTLM Cred Type, etc...)
+* Each major Entity Subtype has its own Python module (`web.py` for Web Services, `samba.py` for samba services, etc., `ntlm.py` for NTLM Cred Type, etc...)
 
 A Python import example:
 ```python
