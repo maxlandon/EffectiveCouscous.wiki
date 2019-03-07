@@ -1,4 +1,4 @@
-The code structure of Entities in EffectiveCouscous is similar to its Transform Code Structure.
+The code structure of Entities in EffectiveCouscous is similar to its [Transform Code Structure](https://github.com/maxlandon/EffectiveCouscous/wiki/Transform-Code-Structure-(Developers)).
 This is because if we want to integrate various tools and their corresponding entities, we also need to easily maintain/add 
 Entities.
 
