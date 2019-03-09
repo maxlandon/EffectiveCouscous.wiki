@@ -14,7 +14,7 @@ Several attempts (Sploitego, MSploitego) have been made at interfacing Metasploi
 
 * Easy-to-use Python RPC librairies for session/console management.
 
-* Sub-optimal fusion of Metasploit workspaces with different entities in Maltego (`IPv4Address`, `Netblock`, `Host`), which seems to lead to a flawed representation of a network's topology (functional, geographical, etc). Example: See "**1/ Workspace Integration**" in [Metasploit](https://github.com/maxlandon/EffectiveCouscous/wiki/Metasploit).
+* Sub-optimal fusion of Metasploit workspaces with different entities in Maltego (`IPv4Address`, `Netblock`, `Host`), which leads to a flawed and unflexible representation of a network's topology (functional, geographical, etc). Example: See "**1/ Workspace Integration**" in [Metasploit](https://github.com/maxlandon/EffectiveCouscous/wiki/Metasploit).
 
 * Unclear/unbounded integration of Metaploit's object model into Maltego's Entity model. Consequently, efficiently consuming (get/post) Metasploit DB was complicated, and would have been more as the number of entities/transforms/ tools would grow. Example: How to represent the variety of operating systems, websites, services, while not making their management too difficult ?
 
