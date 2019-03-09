@@ -1,4 +1,4 @@
-* [Home](https://github.com/maxlandon/EffectiveCouscous/wiki)
+* [_**Home**_](https://github.com/maxlandon/EffectiveCouscous/wiki)
 _____
 1. [**Installation**](https://github.com/maxlandon/EffectiveCouscous/wiki/Installation)
 
