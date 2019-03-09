@@ -13,4 +13,5 @@ As of now, the following principles and constraints that drive this project are:
 
 _Consequently, devising a unified structure in the Python code was utterly important, so that both developers and users can easily access it for maintenance/enhancement/additions._
 
-1.
+* [Transform Code Structure](https://github.com/maxlandon/EffectiveCouscous/wiki/Transform-Code-Structure)
+* [Entity Code Structure](https://github.com/maxlandon/EffectiveCouscous/wiki/Entity-Code-Structure)
