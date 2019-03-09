@@ -5,7 +5,7 @@ Every Metasploit user knows that versatile is paramount, but excessive is meanin
 
 * **Pro Consoles** obviously offer a much broader toolset than the Metasploit Framework. However, the approach of these tools with regard to network data visualization is not perfect. It is mainly composed of lists, processed and acted upon with various statistical tools, as well as systematic vulnerability testing capacities, which are very noisy. This approach is only possible for the owner of the system, because he knows how to explain the noise. He does not have time to try every single path with a human eye. Therefore, and even if these tools have an undeniable use case, they are not fully adapted to red teams. As well, but to a smaller extent than Armitage, professional software might not expose their data to external tools while keeping it in their own GUI.
 
-## II - Implementations
+## II - Maltego-based Implementations
 Several attempts (Sploitego, MSploitego) have been made at interfacing Metasploit with Maltego. _They represents dozens, hundreds of thoughtful iterations toward this goal_. They are definitely an unvaluable help for this project. However, building the optimal interface is complex, and requires both careful planning and the good libraries. These attempts might have lacked either:
 
 #### 1. Technologies & Libraries
