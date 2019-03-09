@@ -1,4 +1,5 @@
 * [Home](https://github.com/maxlandon/EffectiveCouscous/wiki)
+_____
 1. [**Installation**](https://github.com/maxlandon/EffectiveCouscous/wiki/Installation)
 2. [**Usage**](https://github.com/maxlandon/EffectiveCouscous/wiki/Usage)
 3. [**Tool Integration**](https://github.com/maxlandon/EffectiveCouscous/wiki/Tool-Integration)
